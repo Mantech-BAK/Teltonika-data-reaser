@@ -1,0 +1,9 @@
+{
+  "name": "fmb920-ingestion-server",
+  "version": "1.0.0",
+  "description": "TCP ingestion server for Teltonika FMB920 trackers (Codec8 / Codec8 Extended)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
